@@ -1,0 +1,24 @@
+name: Build XEX
+
+on:
+  push:
+    branches: [ "main" ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout Repository
+      uses: actions/checkout@v4
+
+    - name: Setup xsdk
+      run: |
+        # Yahan xsdk setup karne ka command aayega
+        echo "Setting up xsdk toolchain..."
+
+    - name: Build XEX
+      run: |
+        # Yahan build command aayega
+        echo "Building XEX..."
